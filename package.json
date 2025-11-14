@@ -1,0 +1,12 @@
+{
+  "name": "3d-presentation",
+  "version": "1.0.0",
+  "description": "Interactive presentation with 3D models",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["presentation", "3d", "threejs"],
+  "author": "",
+  "license": "MIT"
+}

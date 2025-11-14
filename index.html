@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación 3D Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1: Title -->
+        <div class="slide active" id="slide1">
+            <div class="content">
+                <h1 class="title">Presentación con Modelos 3D</h1>
+                <p class="subtitle">Una experiencia interactiva e inmersiva</p>
+            </div>
+            <div id="canvas-container-1" class="canvas-container"></div>
+        </div>
+
+        <!-- Slide 2: Rotating Cube -->
+        <div class="slide" id="slide2">
+            <div class="content">
+                <h2>Geometría Básica</h2>
+                <p>Cubo 3D con rotación interactiva</p>
+                <ul>
+                    <li>Rotación automática</li>
+                    <li>Iluminación dinámica</li>
+                    <li>Materiales realistas</li>
+                </ul>
+            </div>
+            <div id="canvas-container-2" class="canvas-container"></div>
+        </div>
+
+        <!-- Slide 3: Sphere with Texture -->
+        <div class="slide" id="slide3">
+            <div class="content">
+                <h2>Esfera Texturizada</h2>
+                <p>Modelo 3D con efectos de iluminación</p>
+                <ul>
+                    <li>Superficie reflectante</li>
+                    <li>Sombras suaves</li>
+                    <li>Animación fluida</li>
+                </ul>
+            </div>
+            <div id="canvas-container-3" class="canvas-container"></div>
+        </div>
+
+        <!-- Slide 4: Torus Knot -->
+        <div class="slide" id="slide4">
+            <div class="content">
+                <h2>Geometría Compleja</h2>
+                <p>Nudo toroidal con gradientes de color</p>
+                <ul>
+                    <li>Geometría avanzada</li>
+                    <li>Colores vibrantes</li>
+                    <li>Movimiento suave</li>
+                </ul>
+            </div>
+            <div id="canvas-container-4" class="canvas-container"></div>
+        </div>
+
+        <!-- Slide 5: Multiple Objects -->
+        <div class="slide" id="slide5">
+            <div class="content">
+                <h2>Escena Múltiple</h2>
+                <p>Varios objetos 3D en una escena</p>
+                <ul>
+                    <li>Composición dinámica</li>
+                    <li>Interacción entre objetos</li>
+                    <li>Efectos visuales</li>
+                </ul>
+            </div>
+            <div id="canvas-container-5" class="canvas-container"></div>
+        </div>
+
+        <!-- Slide 6: Final -->
+        <div class="slide" id="slide6">
+            <div class="content">
+                <h1 class="title">¡Gracias!</h1>
+                <p class="subtitle">Presentación creada con Three.js</p>
+                <p class="footer-text">Usa las flechas o haz clic para navegar</p>
+            </div>
+            <div id="canvas-container-6" class="canvas-container"></div>
+        </div>
+    </div>
+
+    <!-- Navigation Controls -->
+    <div class="controls">
+        <button id="prevBtn" class="nav-btn">←</button>
+        <span id="slideCounter" class="slide-counter">1 / 6</span>
+        <button id="nextBtn" class="nav-btn">→</button>
+    </div>
+
+    <!-- Slide Indicators -->
+    <div class="indicators">
+        <span class="indicator active" data-slide="0"></span>
+        <span class="indicator" data-slide="1"></span>
+        <span class="indicator" data-slide="2"></span>
+        <span class="indicator" data-slide="3"></span>
+        <span class="indicator" data-slide="4"></span>
+        <span class="indicator" data-slide="5"></span>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
